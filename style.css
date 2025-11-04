@@ -1,0 +1,166 @@
+body {
+    background-color: #f4f4f4;
+    font-family: 'Lora', serif;
+    color: #333;
+    margin: 0;
+    padding: 50px;
+}
+
+.newspaper-container {
+    max-width: 1400px;
+    margin: auto;
+    background-color: #fef2f7;
+    border: 10px solid #58043d55;
+    padding: 100px; 
+    box-shadow: 0 5 5px rgba(105, 2, 2, 0.1);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #333;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.main-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 6em;
+    text-align: center;
+    font-weight: 700;
+    padding: 20px 0;
+    border-top: 2px solid #333;
+    border-bottom: 2px solid #333;
+    letter-spacing: 2px;
+    color: #540023;
+}
+
+.content {
+    margin-top: 20px;
+}
+
+.main-article {
+    display: flex;
+    gap: 40px;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+.main-article .article-text {
+    flex: 2;
+}
+
+.article-image-placeholder,
+.article-image-placeholder-small,
+.bottom-article-image {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.article-image-placeholder {
+    flex: 1;
+    background-image: url(https://image.vietnamnews.vn/uploadvnnews/Article/2025/11/4/461824_hu%E1%BA%BF%20c%E1%BA%A7u.jpeg);
+    background-color: #e0e0e0;
+    max-height: 350px;
+}
+
+h2, h3 {
+    font-family: 'Lora', serif;
+    font-style: italic;
+    font-weight: extra-bold;
+    margin-top: 0;
+}
+
+h2 {
+    font-size: 24px;
+}
+
+h3 {
+    font-size: 24px;
+}
+
+.date {
+    font-weight: normal;
+    font-weight: semibold;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.click {
+    font-weight: bold;
+
+}
+
+p {
+    line-height: 1.6;
+    text-align: justify;
+    font-size: 16px;
+}
+
+.secondary-articles {
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+.article-item {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.article-image-placeholder-small {
+    flex: 1;
+    background-image: url(https://image.vietnamnews.vn/uploadvnnews/Article/2025/11/4/461705_Thien.jpg);
+    background-color: #e0e0e0;
+    min-height: 300px;
+}
+
+.article-text-small {
+    flex: 2;
+}
+
+.bottom-article-item {
+    flex: 1;
+}
+
+h4 {
+    font-weight: bold;
+    font-size: 30px;
+    text-align: center;
+    border-bottom: 1px solid #333;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+}
+.video-section {
+    text-align: center;
+}
+#bottom-video-2 {
+    
+    /* 1. Remove fixed attributes from the HTML: */
+/* <iframe src="..." frameborder="0"> </iframe> */
+
+/* 2. Wrap the iframe in a container for aspect ratio control: */
+ 
+    position: center;
+     /* padding-bottom: 0; 16:9 Aspect Ratio (9/16 * 100 = 56.25) */
+    height: 0;
+    overflow: hidden;
+    margin: 0px auto; /* Add some margin around the video */
+    max-width: 100px; /* Optional: Sets a maximum size */
+}
+
+/* 3. Style the iframe itself to fill the container */
+.video-responsive iframe {
+    position: center;
+    top: 100;
+    left: 100;
+    width: 100%;
+    height: 100%;
+}
